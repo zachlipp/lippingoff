@@ -3,7 +3,7 @@ categories: [engineering]
 title: 'Comment-delimited Jupyter cells in neovim'
 date: 2024-10-04T00:00:00
 slug: molten
-image: thumbnail.png
+image: thumbnail.webp
 description: Jupyter cells in valid Python files - no JSON nonsense
 ---
 

@@ -3,7 +3,7 @@ categories: [engineering]
 title: 'A minimal nonsense guide to using highlight.js with Anki'
 date: 2024-08-20T00:00:00
 slug: highlight-js-anki
-image: thumbnail.png
+image: thumbnail.webp
 description: Making the rote more exciting
 ---
 

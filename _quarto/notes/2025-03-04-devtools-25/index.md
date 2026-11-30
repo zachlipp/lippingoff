@@ -3,7 +3,7 @@ categories: [engineering]
 title: "My developer tools: 2025 edition"
 date: 2025-03-04
 slug: devtools-2025
-image: thumbnail.png
+image: thumbnail.webp
 description: Technology is fun sometimes
 ---
 

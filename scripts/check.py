@@ -58,14 +58,26 @@ PATH_TOKEN = re.compile(r"[\w./-]*[\w-]\.[A-Za-z0-9]{1,8}\b")
 CODE = re.compile(r"```.*?```|`[^`\n]*`", re.S)
 BOT_BLOCKED = {403, 429, 999}
 PLACEHOLDER_SHA = "97dfdc370dcab40ec75fc925ab4a9db736891106ee1b1801379badd2a0f16395"
-THUMB_SIZE = (1200, 675)
+THUMB_SIZE = (640, 360)
 
 
-def png_size(p: Path) -> tuple[int, int] | None:
-    head = p.read_bytes()[:24]
-    if head[:8] != b"\x89PNG\r\n\x1a\n" or head[12:16] != b"IHDR":
+def webp_size(p: Path) -> tuple[int, int] | None:
+    head = p.read_bytes()[:30]
+    if len(head) < 30 or head[:4] != b"RIFF" or head[8:12] != b"WEBP":
         return None
-    return int.from_bytes(head[16:20], "big"), int.from_bytes(head[20:24], "big")
+
+    def le(start: int, end: int) -> int:
+        return int.from_bytes(head[start:end], "little")
+
+    match head[12:16]:
+        case b"VP8 ":
+            return le(26, 28) & 0x3FFF, le(28, 30) & 0x3FFF
+        case b"VP8L":
+            bits = le(21, 25)
+            return (bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1
+        case b"VP8X":
+            return le(24, 27) + 1, le(27, 30) + 1
+    return None
 
 
 failures: list[str] = []
@@ -184,19 +196,19 @@ def check_sections():
             for key in required:
                 if not fm.get(key):
                     fail(where, f"missing `{key}` in front matter")
-            thumb = d / "thumbnail.png"
+            thumb = d / "thumbnail.webp"
             if not thumb.exists():
-                fail(where, "missing thumbnail.png")
+                fail(where, "missing thumbnail.webp")
             else:
                 check_thumb(where, thumb)
 
 
 def check_thumb(where: str, thumb: Path):
-    if is_placeholder(thumb) or thumb.suffix != ".png":
+    if is_placeholder(thumb):
         return
-    size = png_size(thumb)
+    size = webp_size(thumb)
     if size is None:
-        fail(where, f"{thumb.name} is not a PNG")
+        fail(where, f"{thumb.name} is not a WebP")
     elif size != THUMB_SIZE:
         fail(
             where,
@@ -386,7 +398,7 @@ def check_dead():
             fail("dead", f"empty directory {rel(d)}")
         for f in filenames:
             p = (d / f).resolve()
-            if f in NEVER_DEAD or f == "thumbnail.png" or p in referenced:
+            if f in NEVER_DEAD or f == "thumbnail.webp" or p in referenced:
                 continue
             if is_render_artifact(p):
                 warn("dead", f"stray render output {rel(p)} (delete it)")

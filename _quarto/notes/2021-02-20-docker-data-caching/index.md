@@ -3,7 +3,7 @@ title: Caching data with Docker
 date: 2021-02-20T00:00:00
 slug: docker-data-caching
 categories: [engineering]
-image: thumbnail.gif
+image: thumbnail.webp
 description: Misuing docker can be fun sometimes
 ---
 

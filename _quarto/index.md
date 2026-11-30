@@ -2,12 +2,12 @@
 title: Zach Lipp
 body-classes: lo-page
 pagetitle: Zach Lipp
-image: static/headshot.png
+image: static/headshot-og.jpg
 ---
 
 ::: {.lo-about}
 ::: {.lo-thumb}
-![Courtesy of [Margins](https://margins.app/) ](static/headshot.png)
+![Courtesy of [Margins](https://margins.app/) ](static/headshot.webp)
 :::
 
 ::: {}

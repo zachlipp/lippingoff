@@ -20,7 +20,7 @@ This site deploys using GitHub Actions and GitHub Pages.
 
 ### Correct thumbnail size
 
-`magick in.png -resize 1200x675! thumbnail.png && open thumbnail.png`
+`magick in.png -resize 640x360! -quality 80 thumbnail.webp && open thumbnail.webp`
 
 ## Coding agents
 

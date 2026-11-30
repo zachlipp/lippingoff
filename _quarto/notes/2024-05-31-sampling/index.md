@@ -12,7 +12,7 @@ resources:
   - sketch/index.html
   - sketch/sketch.js
   - sketch/style.css
-image: thumbnail.png
+image: thumbnail.webp
 description: An interactive guide to language model sampling parameters
 ---
 
