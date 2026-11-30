@@ -1,14 +1,14 @@
 ---
-title: "Talks"
-page-layout: full
+title: Talks
+body-classes: lo-page
 listing:
   contents:
     - "*/index.md"
   sort: "date desc"
-  sort-ui: false
-  filter-ui: false
-  type: table
-  fields: [date, title, venue, description]
-  field-display-names:
-    venue: "Venue"
+  template: ../_cards.ejs
+  date-format: "MM.YYYY"
+  template-params:
+    heading: Talks
+    fallback: slides
+    venue: true
 ---

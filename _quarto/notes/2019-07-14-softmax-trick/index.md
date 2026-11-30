@@ -2,8 +2,9 @@
 title: Cute math trick and some tips for proofs
 date: '2019-07-14'
 slug: softmax-trick
-categories: []
-tags: []
+categories: [engineering]
+image: thumbnail.png
+description: What I learned doing the math
 ---
 
 # Cute math trick and some tips for proofs

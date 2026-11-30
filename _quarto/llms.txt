@@ -1,0 +1,8 @@
+# Zach Lipp
+
+> Software and machine learning engineer in New York. Personal site with explainers, talks, and open-source projects.
+
+- [About](https://lippingoff.com/): who I am and how to reach me
+- [Projects](https://lippingoff.com/projects/): personal and open-source projects
+- [Notes](https://lippingoff.com/notes/): writing, including an interactive guide to language model sampling
+- [Talks](https://lippingoff.com/slides/): conference and meetup talks with slides and recordings

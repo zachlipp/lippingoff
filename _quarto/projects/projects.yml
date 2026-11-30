@@ -1,0 +1,57 @@
+- title: "CreditIt"
+  date: 2026-11-15
+  stack: "Swift"
+  description: "A tracking tool to link your mood and your everyday accomplishments"
+  site: https://www.creditit.app/
+  image: ../static/projects/2026-11-15-creditit.gif
+- title: "Off-Grid Analytics"
+  date: 2026-06-15
+  stack: "React · WebAssembly · SQL"
+  description: "A private data orchestration app that runs locally, with a React frontend. Your data stays on your machine"
+  image: ../static/projects/2026-01-01-off-grid-analytics.png
+  site: https://off-grid-analytics.lippingoff.com/
+  source: https://github.com/zachlipp/off-grid-analytics
+- title: "Jupyter cells in neovim"
+  date: 2024-10-04
+  stack: "Lua · neovim"
+  description: Jupyter cells in valid Python files - no JSON nonsense
+  image: ../static/projects/2024-10-04-molten.png
+  path: ../notes/2024-10-04-molten/index.md
+  source: https://gist.github.com/zachlipp/da4a94237c3b61622510026b9bb0ba72
+- title: "Syntax highlighting for Anki"
+  date: 2024-08-20
+  stack: "JavaScript · highlight.js · CSS"
+  description: "Syntax highlighting for using Anki for coding. Syncs to AnkiWeb so it works on mobile, too"
+  image: ../static/projects/2024-08-20-anki-syntax-highlighting.png
+  path: ../notes/2024-08-20-anki-syntax-highlighting/index.md
+- title: "Visualizing language model sampling"
+  date: 2024-05-31
+  stack: "JavaScript · p5.js · Python"
+  description: "Tweak parameters to learn how they work"
+  image: ../static/projects/2024-05-31-visualizing-sampling.png
+  path: ../notes/2024-05-31-sampling/index.md
+- title: "OpenVDB build container"
+  date: 2024-09-01
+  stack: "Docker"
+  description: "Untangled a mess of C/++ dependencies to build an OpenVDB that could load Python bindings"
+  image: ../static/projects/2024-01-01-openvdb-docker.png
+  source: https://github.com/joachimbbp/openvdb_docker
+- title: "Object detection service"
+  date: 2023-12-20
+  stack: "Python · FastAPI · YOLOv5 · Docker"
+  description: "A containerized app for object detection"
+  image: ../static/projects/2023-12-20-object-detection-service.png
+  source: https://github.com/zachlipp/object-detection-service
+- title: "Distributed tracing demo"
+  date: 2023-02-01
+  stack: "Python · OpenTelemetry · Jaeger"
+  description: "Some fake, simple microservices to demystify distributed tracing"
+  image: ../static/projects/2023-02-01-tracing-demo.png
+  source: https://github.com/zachlipp/pycascades_demo_2023
+  path: ../slides/2023-03-18-pycascades-2023/index.md
+- title: "Sanders 2020 network visualizer"
+  date: 2020-10-06
+  stack: "Python · Dash · Plotly · NetworkX"
+  description: "A proof-of-concept visualization project for the Sanders 2020 primary campaign"
+  image: ../static/projects/2020-10-06-network-visualizer.gif
+  source: https://github.com/zachlipp/network-visualizer

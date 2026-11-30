@@ -1,33 +1,12 @@
 ---
 title: Projects
-page-layout: full
+body-classes: lo-page
 listing:
-  - id: major
-    contents: major.yaml
-    sort: "date"
-    sort-ui: false
-    filter-ui: false
-    type: table
-    fields: [title, dates, description]
-    field-display-names:
-      dates: Date
-  - id: minor
-    contents: minor.yaml
-    sort: "date desc"
-    sort-ui: false
-    filter-ui: false
-    type: table
-    fields: [title, dates, description]
-    field-display-names:
-      dates: Date
+  contents:
+    - projects.yml
+  sort: "date desc"
+  template: ../_cards.ejs
+  date-format: "MM.YYYY"
+  template-params:
+    heading: Projects
 ---
-
-## Major projects
-
-::: {#major}
-:::
-
-## Examples and proofs of concept
-
-::: {#minor}
-:::

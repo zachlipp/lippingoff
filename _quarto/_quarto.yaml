@@ -1,18 +1,25 @@
 project:
   type: website
-  resources: static
+  resources:
+    - static
+    - llms.txt
   output-dir: ../_site
   preview:
     port: 4870
 website:
   title: Lipping Off
   site-url: https://lippingoff.com
+  favicon: static/favicon.png
+  open-graph: true
+  twitter-card: true
   navbar:
+    background: "#000000"
+    foreground: "#e8e8f0"
     right:
       - href: index.md
         text: about
-      - href: posts/index.md
-        text: posts
+      - href: notes/index.md
+        text: notes
       - href: slides/index.md
         text: talks
       - href: projects/index.md
@@ -20,5 +27,10 @@ website:
 format:
   html:
     theme: [brand, theme.scss]
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Lato:ital,wght@0,300;0,400;0,700;1,400;1,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     template-partials:
       - slides/_partials/title-metadata.html

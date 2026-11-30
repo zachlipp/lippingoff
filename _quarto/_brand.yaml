@@ -1,6 +1,6 @@
 color:
   palette:
-    bg: "#161616"
+    bg: "#000000"
     fg: "#f2f4f6"
     sel0: "#2a2a2a"
     sel1: "#525256"
@@ -21,8 +21,6 @@ color:
   primary: cyan
   link: pink
 typography:
-  fonts:
-    - family: Montserrat
-      source: google
-  base: Montserrat
+  base: Lato
   headings: Montserrat
+  monospace: JetBrains Mono

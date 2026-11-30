@@ -1,7 +1,10 @@
 ---
+categories: [engineering]
 title: "My developer tools: 2025 edition"
 date: 2025-03-04
 slug: devtools-2025
+image: thumbnail.png
+description: Technology is fun sometimes
 ---
 
 I have stewed on like a dozen blog posts for quite some time, and a good chunk of them boil down to _write about that tool you love to use_ or \*write about that tool you ~~hate~~ **_do not love_** to use.\* These ideas stayed in the pot for a long, long time (so long I forgot I had even drafted some of these posts!). Rather than serve overcooked stew, let's start fresh with some small plates. Today I'll just focus on the positive - I could use more of that.

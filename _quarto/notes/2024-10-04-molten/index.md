@@ -1,7 +1,10 @@
 ---
+categories: [engineering]
 title: 'Comment-delimited Jupyter cells in neovim'
 date: 2024-10-04T00:00:00
 slug: molten
+image: thumbnail.png
+description: Jupyter cells in valid Python files - no JSON nonsense
 ---
 
 ## Introduction
@@ -20,9 +23,9 @@ mood = "great"
 # ---
 ```
 
-This feels to me like the best of both worlds: The adaptability of notebooks without sacrificing simple version control. Because I'm ~~a stubborn old dog that doesn't want to learn new tricks~~ ***privacy-conscious***, I wanted a tool like this within neovim. I got the [`molten.nvim`](https://github.com/benlubas/molten-nvim) package to support this sort of flow after some tinkering. Here's a demo ([view a larger version with syntax highlighting here](https://asciinema.org/a/XQY1dNkzL9RyUWP5mf5uy4vgf)):
+This feels to me like the best of both worlds: The adaptability of notebooks without sacrificing simple version control. Because I'm ~~a stubborn old dog that doesn't want to learn new tricks~~ ***privacy-conscious***, I wanted a tool like this within neovim. I got the [`molten.nvim`](https://github.com/benlubas/molten-nvim) package to support this sort of flow after some tinkering. Here's a demo:
 
-<img src="./demo.gif" style="max-width: 100%; max-height: 100%">
+{{< video demo.mp4 >}}
 
 ## Usage
 With `\mi`, I start a Jupyter kernel, and with `\m` I run a cell. Moving the cursor out of the cell hides the displayed output, and moving the cursor back into a cell displays it again. If you'd like to try it for yourself, I've made a minimal implementation [here](https://gist.github.com/zachlipp/da4a94237c3b61622510026b9bb0ba72) and provided some instructions for setting up the environment.

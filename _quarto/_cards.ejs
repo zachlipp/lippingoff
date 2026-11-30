@@ -1,0 +1,24 @@
+```{=html}
+<% const years = items.map(i => (String(i.date || '').match(/\d{4}/) || [])[0]).filter(Boolean).sort(); const span = years.length ? (years[0] === years[years.length - 1] ? years[0] : years[0] + '—' + years[years.length - 1]) : ''; %>
+<div class="lo-head">
+<h1 class="lo-display"><%= templateParams.heading %></h1>
+<span class="lo-mono"><%= templateParams.readout || span %></span>
+</div>
+<div class="lo-grid lo-grid-2">
+<% for (let i = 0; i < items.length; i++) { const item = items[i]; const on = !!item.recording_url; const flag = on ? 'recording' : (templateParams.fallback || ''); const cats = templateParams.categories && item.categories && item.categories.length ? item.categories.join(', ') : ''; const meta = [templateParams.venue && item.venue, item.stack, cats].filter(Boolean).join(' · '); const links = [['write-up', item.path, ''], ['site', item.site, ' ↗'], ['source', item.source, ' ↗']].filter(l => l[1]); const href = item.path || item.site || ''; const extlinks = href ? links.slice(1) : links; %>
+<div class="lo-cell lo-card lo-accent-<%= (items.length - i - 1) % 4 %>">
+<div class="lo-thumb"><% if (item.image) { %><img src="<%- item.image %>" alt=""><% } %></div>
+<div class="lo-cardhead">
+<span class="lo-mono <%= on ? 'lo-on' : '' %>"><%= flag ? (on ? '● ' : '○ ') + flag : '' %></span>
+<% if (item.date) { %><span class="lo-mono lo-date"><%= item.date %></span><% } %>
+</div>
+<h3 class="lo-title"><% if (href) { %><a class="lo-stretch" href="<%- href %>"><%= item.title %></a><% } else { %><%= item.title %><% } %></h3>
+<p class="lo-summary"><%= item.description || '' %></p>
+<div class="lo-cardfoot">
+<span class="lo-mono"><%= meta %></span>
+<% if (extlinks.length) { %><span class="lo-extlinks"><% for (const [label, url, mark] of extlinks) { %><a class="lo-mono lo-extlink" href="<%- url %>"><%= label + mark %></a><% } %></span><% } %>
+</div>
+</div>
+<% } %>
+</div>
+```

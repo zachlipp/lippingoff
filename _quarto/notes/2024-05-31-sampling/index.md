@@ -1,8 +1,8 @@
 ---
+categories: [engineering]
 title: Visualizing language model sampling
 date: 2024-05-31
 slug: visualizing-sampling
-tags: []
 filters:
   - rotate.lua
 css: rotate.css
@@ -12,6 +12,8 @@ resources:
   - sketch/index.html
   - sketch/sketch.js
   - sketch/style.css
+image: thumbnail.png
+description: An interactive guide to language model sampling parameters
 ---
 
 I have been reading, implementing, and playing with [The Curious Case of Neural Text Degeneration](https://arxiv.org/abs/1904.09751), a wonderful paper on sampling from language models. I want to give some background on why we sample from language models, how we can sample from them, and why nucleus sampling (or top-p sampling), introduced in this paper, works so well.

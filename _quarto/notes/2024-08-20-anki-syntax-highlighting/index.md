@@ -1,7 +1,10 @@
 ---
+categories: [engineering]
 title: 'A minimal nonsense guide to using highlight.js with Anki'
 date: 2024-08-20T00:00:00
 slug: highlight-js-anki
+image: thumbnail.png
+description: Making the rote more exciting
 ---
 
 I've been using the flashcard program Anki religiously to study programming concepts. It's been even less exciting than it sounds because I haven't had syntax highlighting; all my code has looked like this:
